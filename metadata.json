@@ -1,0 +1,6 @@
+{
+  "name": "Shahed Network Store",
+  "description": "متجر شبكة شاهد للإنترنت وحلول الأمان - الشريك الموثوق لخدمات الإنترنت المتميزة والحلول الأمنية المتطورة مع دعم فني مستمر.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
